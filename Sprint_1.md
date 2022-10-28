@@ -5,8 +5,8 @@
 2. записати завдання в trello
 3. розприділити завдання
 -------------------------------
->* [viktoriiakychan](https://github.com/viktoriiakychan)
->* [Gormax77](https://github.com/Gormax77)
->* [Knyazevv](https://github.com/Knyazevv)
->* [9ErRoR6](https://github.com/9ErRoR6)
->* [kraakadil](https://github.com/kraakadil)
+>* [Melnychuk Max](https://github.com/kraakadil)
+>* [Viktoriia Kychan](https://github.com/viktoriiakychan)
+>* [Halytskiy Palvo](https://github.com/Knyazevv)
+>* [Goroshko Max](https://github.com/Gormax77)
+>* [Ripa Andryi](https://github.com/9ErRoR6)
