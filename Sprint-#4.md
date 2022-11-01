@@ -8,3 +8,7 @@
 
 ***
 * [Halytskiy Palvo](https://github.com/Knyazevv)
+***
+2. _реалізувати функції Всавки, Копіювання, Виділення,...
+***
+* [Ripa Andrii](https://github.com/9ErRoR6)
